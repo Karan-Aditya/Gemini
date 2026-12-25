@@ -1,0 +1,538 @@
+# PROJECT FAIRMATCH
+## Master Project Documentation
+
+**Version:** 1.0  
+**Status:** Initial Planning  
+**Market:** India  
+**Platform:** Android-first  
+**Brand name:** To be decided  
+**Design direction:** Premium, modern and minimal
+
+---
+
+# 1. Project Overview
+
+## 1.1 Introduction
+
+Project FairMatch is an Android-first dating application designed to encourage meaningful relationships through compatibility-based discovery, balanced profile exposure and controlled incoming likes.
+
+Traditional dating platforms can create two different problems:
+
+- Some users receive very little attention and struggle to gain visibility.
+- Other users receive more incoming attention than they can reasonably evaluate.
+
+FairMatch aims to address these challenges through a more balanced discovery experience.
+
+## 1.2 Vision
+
+To create a dating platform where meaningful compatibility matters more than popularity, endless swiping or paid visibility.
+
+## 1.3 Mission
+
+- Improve opportunities for compatible users to discover one another.
+- Reduce overwhelming incoming likes.
+- Encourage thoughtful participation.
+- Make matching transparent and respectful.
+- Build a safe environment for genuine connections.
+
+## 1.4 Target Market
+
+Initial market: India.
+
+Initial audience:
+- Adults aged 18 and above.
+- People interested in dating and meaningful relationships.
+- Users looking for compatible partners based on shared interests, preferences and intentions.
+
+The initial launch will be limited to a selected geographic area before expanding.
+
+---
+
+# 2. Product Requirements Document (PRD)
+
+## 2.1 Core Features
+
+### A. User Authentication
+
+Users should be able to:
+- Register using a supported authentication method.
+- Log in and log out.
+- Recover account access.
+- Verify their contact information.
+- Complete age eligibility checks.
+
+Only adults aged 18 and above may use the platform.
+
+### B. Profile Management
+
+Each profile should contain:
+
+| Field | Description |
+|---|---|
+| Name | Display name |
+| Date of birth | Age eligibility and age display |
+| Gender | Profile identity |
+| Location | City and approximate discovery area |
+| Photos | Profile images |
+| Bio | Personal introduction |
+| Interests | Hobbies and activities |
+| Lifestyle | Relevant lifestyle preferences |
+| Intentions | Relationship goals |
+| Preferences | Desired match characteristics |
+
+Users should control which profile information is visible.
+
+### C. Smart Discovery
+
+The discovery engine should recommend profiles using:
+
+- Relationship intentions.
+- Shared interests.
+- Personality preferences.
+- Lifestyle compatibility.
+- Communication preferences.
+- Geographic distance.
+
+Users can:
+- Like a profile.
+- Pass on a profile.
+- View compatibility explanations.
+- Manage discovery preferences.
+
+Passing must remain a valid choice and must not be treated as a negative user behaviour.
+
+### D. Daily Engagement System
+
+Proposed daily target: 10 points.
+
+- One unique profile interaction = 2 points.
+- Five unique profile interactions = 10 points.
+- Both likes and passes count.
+- Repeated interactions with the same profile do not generate additional points.
+
+The objective is to encourage users to participate thoughtfully.
+
+A daily target must not become compulsory. Users should be able to pause or take breaks without being unfairly penalized.
+
+### E. Incoming Likes Management
+
+Proposed system:
+
+- Maximum 20 active incoming likes in the review inbox.
+- Individual like expiry after 48 hours.
+- Reviewing an incoming like frees an inbox slot.
+- New eligible likes can enter the available slots.
+- Users can accept, reject or leave an incoming like pending.
+
+Important rules:
+- Viewing a like does not automatically create a match.
+- Sending a like does not guarantee that it will be displayed immediately.
+- Expiry information must be transparent.
+- Users must not be pressured into responding.
+
+The exact queue-entry and expiry rules require validation before implementation.
+
+### F. Mutual Matching
+
+A match is created only when both users express interest.
+
+After matching:
+- A private conversation becomes available.
+- Users can exchange text messages.
+- Users can unmatch.
+- Users can block and report one another.
+
+### G. Messaging
+
+Initial messaging capabilities:
+
+- One-to-one text chat.
+- Message timestamps.
+- Match information.
+- Basic conversation management.
+- Block and report functionality.
+
+Voice notes, video calling and advanced messaging features are outside the initial MVP.
+
+### H. Safety and Verification
+
+- Contact verification.
+- Profile photo moderation.
+- Reporting and blocking.
+- Suspicious-account detection.
+- Spam prevention.
+- Account suspension and appeals.
+- Privacy and account deletion controls.
+
+---
+
+# 3. Non-Functional Requirements
+
+The application should satisfy the following requirements.
+
+| Area | Requirement |
+|---|---|
+| Performance | Responsive discovery and messaging |
+| Security | Secure authentication and authorization |
+| Privacy | Minimal collection of personal information |
+| Scalability | Support future geographic expansion |
+| Reliability | Consistent database transactions |
+| Maintainability | Modular backend architecture |
+| Accessibility | Readable text and accessible controls |
+| Compatibility | Support a defined range of Android devices |
+
+Specific performance targets and supported Android versions will be finalized during technical planning.
+
+---
+
+# 4. Proposed Technology Architecture
+
+## 4.1 Android Application
+
+Proposed technologies:
+- React Native.
+- Expo.
+- TypeScript.
+- React Navigation.
+- TanStack Query for server-state management.
+
+## 4.2 Backend
+
+Proposed technologies:
+- Python.
+- FastAPI.
+- REST API.
+- WebSocket for real-time messaging.
+
+## 4.3 Database
+
+PostgreSQL will store:
+- User accounts.
+- Profiles.
+- Preferences.
+- Likes.
+- Matches.
+- Messages.
+- Reports.
+- Verification records.
+- User activity.
+
+## 4.4 Supporting Services
+
+| Purpose | Proposed service |
+|---|---|
+| Authentication | Secure authentication provider or custom backend |
+| Image storage | Cloudinary or compatible object storage |
+| Push notifications | Firebase Cloud Messaging |
+| Hosting | Cloud infrastructure |
+| API documentation | OpenAPI / Swagger |
+| Version control | Git and GitHub |
+
+These are proposed choices, not yet locked implementation decisions.
+
+## 4.5 High-Level Architecture
+
+Android Application  
+↓  
+FastAPI Backend  
+↓  
+Business Logic Layer  
+↓  
+PostgreSQL Database
+
+Supporting services:
+- Image storage.
+- Push notifications.
+- Recommendation engine.
+- Moderation services.
+
+---
+
+# 5. Database Design
+
+Initial database entities:
+
+### Users
+- id
+- email
+- phone
+- password_hash or authentication_provider_id
+- account_status
+- created_at
+
+### Profiles
+- id
+- user_id
+- display_name
+- date_of_birth
+- gender
+- bio
+- location
+- profile_status
+
+### ProfilePhotos
+- id
+- profile_id
+- image_url
+- display_order
+- moderation_status
+
+### Interests
+- id
+- name
+
+### UserInterests
+- user_id
+- interest_id
+
+### Preferences
+- user_id
+- preferred_age_min
+- preferred_age_max
+- preferred_distance
+- discovery_preferences
+
+### Likes
+- id
+- sender_id
+- receiver_id
+- status
+- created_at
+- expires_at
+
+### Matches
+- id
+- user_one_id
+- user_two_id
+- created_at
+- status
+
+### Messages
+- id
+- match_id
+- sender_id
+- message_content
+- created_at
+- delivery_status
+
+### Reports
+- id
+- reporter_id
+- reported_user_id
+- reason
+- description
+- status
+- created_at
+
+Additional entities for blocks, moderation, verification and activity history will be designed before implementation.
+
+---
+
+# 6. Recommendation and Fairness Engine
+
+## 6.1 Initial Compatibility Model
+
+Proposed initial scoring weights:
+
+| Factor | Weight |
+|---|---:|
+| Relationship intentions | 25% |
+| Shared interests | 20% |
+| Personality preferences | 20% |
+| Lifestyle | 15% |
+| Communication preferences | 10% |
+| Geographic proximity | 10% |
+| **Total** | **100%** |
+
+These weights are initial hypotheses, not scientifically validated measures.
+
+## 6.2 Fair Exposure
+
+The discovery system should consider:
+
+- Compatibility.
+- User preferences.
+- Recent activity.
+- Previous profile exposure.
+- Repeated exposure frequency.
+- Geographic availability.
+
+Where candidates have comparable compatibility, less-exposed eligible profiles should receive additional discovery opportunities.
+
+The algorithm must not promise equal matches or guaranteed likes.
+
+## 6.3 Algorithm Transparency
+
+Users should understand broad reasons behind recommendations, such as:
+
+- Shared interests.
+- Similar relationship intentions.
+- Compatible lifestyle preferences.
+
+The application should avoid presenting a compatibility score as a guarantee of relationship success.
+
+---
+
+# 7. Safety, Privacy and Trust
+
+Safety is a core product requirement, not a later enhancement.
+
+Requirements:
+- Strict adult-only access.
+- Secure handling of authentication credentials.
+- Data minimization.
+- Consent-based profile visibility.
+- User blocking and reporting.
+- Moderation workflows.
+- Secure private messaging.
+- Account deletion.
+- Clear privacy policy and terms.
+- Protection against spam, scraping and harassment.
+
+Before an Indian public launch, the product must undergo applicable legal and privacy compliance review, including relevant Indian data protection requirements.
+
+---
+
+# 8. UI/UX Guidelines
+
+## Design Direction
+
+Premium, modern and minimal.
+
+Principles:
+- Simple navigation.
+- Clear typography.
+- Spacious layouts.
+- Consistent components.
+- Minimal visual clutter.
+- Accessible colour contrast.
+- Respectful language.
+- No manipulative engagement patterns.
+
+## Initial Screens
+
+1. Splash screen.
+2. Welcome screen.
+3. Registration.
+4. Login.
+5. Profile onboarding.
+6. Photo upload.
+7. Interest selection.
+8. Discovery.
+9. Profile details.
+10. Incoming likes.
+11. Matches.
+12. Chat.
+13. Settings.
+14. Safety and reporting.
+
+The final visual identity, colours, typography and logo will be defined separately.
+
+---
+
+# 9. Development Roadmap
+
+## Phase 1 — Planning
+- Finalize product identity.
+- Approve the PRD.
+- Finalize feature scope.
+- Define user journeys.
+- Complete database design.
+
+## Phase 2 — UI/UX
+- Design wireframes.
+- Establish design system.
+- Create high-fidelity screens.
+- Review usability.
+
+## Phase 3 — Android Foundation
+- Initialize React Native project.
+- Configure navigation.
+- Build authentication screens.
+- Implement profile onboarding.
+- Build discovery interface.
+
+## Phase 4 — Backend
+- Set up FastAPI.
+- Configure PostgreSQL.
+- Implement authentication.
+- Build profile APIs.
+- Implement likes and matching APIs.
+
+## Phase 5 — Core Features
+- Compatibility engine.
+- Fair exposure.
+- Incoming likes queue.
+- Messaging.
+- Push notifications.
+
+## Phase 6 — Testing
+- Functional testing.
+- Security testing.
+- Privacy review.
+- Usability testing.
+- Performance testing.
+
+## Phase 7 — Private Beta
+- Recruit consenting adult testers.
+- Launch in a limited geographic area.
+- Measure real user experience.
+- Improve the product based on feedback.
+
+## Phase 8 — Public Launch
+- Complete release checks.
+- Prepare Google Play listing.
+- Publish the Android application.
+- Monitor performance and safety.
+
+---
+
+# 10. Success Metrics
+
+We should measure product quality rather than maximizing time spent in the application.
+
+Primary metrics:
+- Successful profile completion.
+- Relevant profile discovery.
+- Mutual matches.
+- Meaningful conversation starts.
+- Conversation quality feedback.
+- User satisfaction.
+- User retention.
+- Reports and safety incidents.
+- Distribution of profile exposure.
+
+Likes, swipes and screen time should not be treated as the only measures of success.
+
+---
+
+# 11. Initial Product Decisions
+
+| Decision | Current status |
+|---|---|
+| Product name | Pending |
+| Market | India first |
+| Platform | Android first |
+| Design | Premium, modern, minimal |
+| Frontend | React Native + Expo proposed |
+| Backend | FastAPI proposed |
+| Database | PostgreSQL proposed |
+| Incoming likes cap | 20 proposed |
+| Like expiry | 48 hours proposed |
+| Daily engagement | 10 points proposed |
+| Compatibility weights | Initial proposal |
+| Public launch location | Pending |
+
+---
+
+# 12. Immediate Next Steps
+
+1. Approve and refine this documentation.
+2. Finalize the product name and brand identity.
+3. Create detailed user-flow diagrams.
+4. Finalize database schema and API contracts.
+5. Create Android UI wireframes.
+6. Initialize the GitHub repository.
+7. Begin implementation.
+
+**Project principle: Build for trust, compatibility and meaningful connections — not endless engagement.**

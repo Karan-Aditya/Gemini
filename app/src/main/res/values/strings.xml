@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">FairMatch</string>
+    <string name="tagline">Less swiping. More connecting.</string>
+    <string name="sub_tagline">Dating is not a competition for attention. It is an opportunity to find compatibility.</string>
+    <string name="sign_in_google">Sign in with Google</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_likes">Likes</string>
+    <string name="nav_matches">Matches</string>
+    <string name="nav_profile">Profile</string>
+    <string name="daily_engagement_title">Daily Meaningful Engagement</string>
+    <string name="likes_inbox_title">Incoming Likes Inbox</string>
+    <string name="likes_inbox_subtitle">Capped at 20 active likes with a transparent 48-hour expiry</string>
+    <string name="compatibility_disclaimer">Compatibility score is a recommendation aid, not a prediction of relationship success.</string>
+    <string name="adult_only_notice">Adults 18+ only. Your data is never sold.</string>
+</resources>

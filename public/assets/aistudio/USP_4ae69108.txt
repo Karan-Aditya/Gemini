@@ -1,0 +1,367 @@
+# PROJECT FAIRMATCH
+## Unique Selling Proposition (USP) & Product Differentiation Document
+
+**Document Version:** 1.0  
+**Project:** FairMatch (Working Codename)  
+**Market:** India  
+**Platform:** Android First  
+**Positioning:** Premium, Modern, Compatibility-Driven Dating
+
+---
+
+# 1. Our Core Idea
+
+### Dating should be about compatibility, not popularity.
+
+Most dating platforms are built around profile discovery, likes, swipes and matches.
+
+Our approach is different.
+
+We want to create a dating ecosystem where:
+
+- Users get fair opportunities to be discovered.
+- Incoming attention is manageable.
+- Compatibility matters more than profile popularity.
+- Users participate thoughtfully.
+- Both people have an equal say in creating a connection.
+
+**Our central promise: More meaningful opportunities, less dating-app exhaustion.**
+
+---
+
+# 2. What Makes Our App Special?
+
+We are proposing six major differentiators.
+
+## USP 1: Fair Exposure Algorithm
+
+### The problem
+
+On conventional dating platforms, visibility can become uneven.
+
+Some profiles receive significantly more exposure, while others struggle to appear in discovery feeds.
+
+This can create a popularity-driven experience.
+
+### Our solution
+
+Build a discovery algorithm that considers both compatibility and exposure fairness.
+
+The recommendation engine considers:
+
+- Compatibility score.
+- User preferences.
+- Geographic distance.
+- Recent activity.
+- Number of recent profile impressions.
+- Previous exposure frequency.
+
+### Special mechanism
+
+When two profiles have similar compatibility, the system can prioritize the less-exposed profile.
+
+For example:
+
+| Profile | Compatibility | Recent exposure |
+|---|---:|---|
+| User A | 88% | Very high |
+| User B | 86% | Low |
+
+Our system may show User B first because they have received fewer discovery opportunities.
+
+### Why it matters
+
+We cannot guarantee everyone an equal number of matches, but we can make profile discovery more balanced.
+
+---
+
+## USP 2: Limited Incoming Likes — Maximum 20
+
+### The problem
+
+Receiving too many likes can become overwhelming.
+
+Users may not have enough time to evaluate every incoming profile.
+
+Meanwhile, other users struggle to get noticed.
+
+### Our solution
+
+Introduce a controlled incoming-like inbox.
+
+**Maximum 20 active incoming likes.**
+
+How it works:
+
+1. A user receives an incoming like.
+2. The like enters their active inbox if a slot is available.
+3. The user can review it.
+4. They can accept, reject or leave it pending.
+5. When a slot becomes available, another eligible incoming like can enter the inbox.
+6. Every like has a transparent 48-hour expiry policy.
+
+### Important distinction
+
+This is an inbox limit, not a limit on how many people can express interest.
+
+Incoming likes must not disappear secretly or be permanently discarded just because the inbox is full.
+
+The queue should be transparent, fair and designed to avoid rewarding only the fastest users.
+
+### Why it matters
+
+- Reduces incoming-like overload.
+- Encourages thoughtful profile review.
+- Gives more incoming likes an opportunity to be considered over time.
+
+---
+
+## USP 3: Daily Meaningful Engagement
+
+### The problem
+
+Dating apps can encourage endless scrolling and passive browsing.
+
+Many users spend time browsing without making thoughtful decisions.
+
+### Our solution
+
+Introduce a daily 10-point engagement system.
+
+| Activity | Points |
+|---|---:|
+| Like one unique profile | 2 |
+| Pass one unique profile | 2 |
+| Five unique interactions | 10 |
+
+Both positive and negative decisions count.
+
+### Special mechanism
+
+The objective is to encourage users to evaluate a small number of profiles thoughtfully rather than swipe endlessly.
+
+Users can take breaks without losing access or being punished.
+
+### Why it matters
+
+We want deliberate participation, not compulsive engagement.
+
+---
+
+## USP 4: Compatibility Before Popularity
+
+### The problem
+
+A profile can receive attention because of photographs or popularity, even when two people have little in common.
+
+### Our solution
+
+Introduce a transparent compatibility engine.
+
+Initial proposed weights:
+
+| Compatibility factor | Weight |
+|---|---:|
+| Relationship intentions | 25% |
+| Shared interests | 20% |
+| Personality preferences | 20% |
+| Lifestyle | 15% |
+| Communication preferences | 10% |
+| Distance | 10% |
+
+### Special mechanism
+
+Instead of simply showing someone a profile, explain why the recommendation was made.
+
+Example:
+
+**Why you might connect:**
+- Both enjoy travelling.
+- Similar relationship intentions.
+- Shared interest in fitness.
+- Compatible communication preferences.
+
+The score is a recommendation aid, not a prediction of relationship success.
+
+### Why it matters
+
+Users can make more informed decisions before expressing interest.
+
+---
+
+## USP 5: No Paywall for Basic Mutual Connections
+
+### The problem
+
+Some dating platforms monetize access to certain discovery and incoming-like features.
+
+This can make users feel that meaningful connections are locked behind subscriptions.
+
+### Our solution
+
+Our basic experience should include:
+
+- Seeing eligible incoming likes.
+- Expressing interest.
+- Creating mutual matches.
+- Basic messaging after matching.
+- Blocking and reporting.
+- Essential privacy controls.
+
+### Monetization philosophy
+
+We can offer premium features, but the basic ability to connect with someone who also likes you should not be paywalled.
+
+Potential premium features:
+- Additional discovery filters.
+- Optional profile customization.
+- Advanced compatibility insights.
+- Additional profile curation tools.
+
+No selling guaranteed visibility or guaranteed matches.
+
+---
+
+## USP 6: Mutual Interest, Not One-Sided Pressure
+
+### The problem
+
+Users may feel pressured to respond to every incoming interaction.
+
+A match should not imply an obligation to start or continue a conversation.
+
+### Our solution
+
+A match occurs only when both users express interest.
+
+After matching:
+- Chat becomes available.
+- Either person can initiate.
+- Either person can unmatch.
+- Both can block or report.
+- No one is forced to continue a conversation.
+
+### Why it matters
+
+The platform respects individual choice and consent.
+
+---
+
+# 3. Our Competitive Differentiation
+
+The following is our proposed positioning, not a verified feature-by-feature audit of competitors.
+
+| Feature | Conventional dating-app model | Our proposed approach |
+|---|---|---|
+| Discovery | Swipe/profile feeds | Compatibility + fair exposure |
+| Incoming likes | Varies by platform | Controlled review inbox |
+| Profile exposure | Recommendation-driven | Exposure fairness explicitly considered |
+| Engagement | Often swipe-centric | Small daily interaction target |
+| Compatibility | Varies by platform | Explainable compatibility factors |
+| Basic matching | Platform-dependent | Free basic mutual connections |
+| User choice | Varies | Passes, breaks and consent respected |
+
+---
+
+# 4. The Biggest Differentiator
+
+Our strongest idea is not the 20-like limit or the 10-point system individually.
+
+It is the combination of:
+
+1. Fair exposure.
+2. Controlled incoming attention.
+3. Compatibility-first recommendations.
+4. Thoughtful engagement.
+5. Accessible mutual connections.
+
+Together, these create a different product philosophy.
+
+**We are not trying to maximize the number of swipes. We are trying to improve the quality of opportunities to connect.**
+
+---
+
+# 5. Features We Should NOT Build
+
+To preserve user trust, we should avoid:
+
+- Fake likes or fake matches.
+- Artificially inflated compatibility scores.
+- Paid guaranteed visibility.
+- Punishing users for inactivity.
+- Forced daily swiping.
+- Hidden expiration rules.
+- Selling personal dating information.
+- Gender-based assumptions about attractiveness or desirability.
+- Manipulative notifications designed to create anxiety.
+
+Trust should be a competitive advantage.
+
+---
+
+# 6. Our Long-Term Competitive Advantage
+
+Over time, we can develop:
+
+### A. Better Compatibility Intelligence
+Learn from voluntary feedback and successful user experiences without treating relationship outcomes as a simplistic prediction problem.
+
+### B. Fair Discovery Infrastructure
+Build a measurable exposure system that detects and reduces unfair distribution.
+
+### C. Healthy Dating Experience
+Reward meaningful decisions rather than maximizing screen time.
+
+### D. India-First Product Understanding
+Support relevant languages, local discovery preferences, cultural diversity and privacy expectations without stereotyping users.
+
+---
+
+# 7. Product Success Metrics
+
+We should measure:
+
+- Distribution of profile impressions.
+- Number of users receiving discovery opportunities.
+- Mutual match rate.
+- Meaningful conversation starts.
+- User satisfaction.
+- Incoming-like review experience.
+- Safety and moderation outcomes.
+- Retention based on user satisfaction, not compulsive usage.
+
+---
+
+# 8. Our Brand Positioning
+
+### Proposed tagline
+
+**"Less swiping. More connecting."**
+
+Alternative taglines:
+
+- "Connection over competition."
+- "Be seen for who you are."
+- "A fairer way to find your person."
+- "Where compatibility comes first."
+
+### Brand personality
+
+- Trustworthy.
+- Inclusive.
+- Modern.
+- Respectful.
+- Intelligent.
+- Emotionally mature.
+
+---
+
+# 9. Final Product Definition
+
+FairMatch is a compatibility-driven dating platform that aims to make online dating more balanced through fair profile discovery, controlled incoming attention, thoughtful participation and accessible mutual connections.
+
+Its purpose is not to guarantee everyone the same number of likes or matches.
+
+Its purpose is to give compatible people a fairer opportunity to discover one another.
+
+**Our philosophy: Dating is not a competition for attention. It is an opportunity to find compatibility.**

@@ -1,0 +1,6 @@
+{
+  "name": "FairMatch",
+  "description": "Compatibility-driven dating app with fair exposure, a 20-like review inbox, transparent compatibility breakdowns, and thoughtful daily engagement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
